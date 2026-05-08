@@ -76,8 +76,6 @@ document.addEventListener('alpine:init', () => {
                 this.data = Object.assign(this.data, newData);
                 this.save();
             }
-
-            return newData;
         },
         async get(key) {
             if (!this.data) {
@@ -89,7 +87,7 @@ document.addEventListener('alpine:init', () => {
             }
 
             if (!this.data[key] ) {
-                this.data[key] = await this.refresh(key);
+                await this.refresh(key);
             }
 
             return this.data[key];
