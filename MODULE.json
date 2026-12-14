@@ -1,0 +1,9 @@
+{
+    "module_name": "MageOS_AlpineLocalStorage",
+    "composer_name": "mage-os/module-alpine-local-storage",
+    "sequence": [
+        "MageOS_AlpineLoader",
+        "Magento_Store"
+    ],
+    "phpstan_level": "8"
+}
